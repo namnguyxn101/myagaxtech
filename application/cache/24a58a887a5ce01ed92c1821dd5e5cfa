@@ -1,0 +1,14 @@
+a:2:{s:6:"expire";d:1745452543;s:7:"headers";a:0:{}}ENDCI---><pre>Array
+(
+    [0] => Array
+        (
+            [id] => 2
+            [tag_id] => 2
+            [object_id] => 144
+            [module] => post
+            [name] => 
+            [alias] => 
+        )
+
+)
+</pre>
